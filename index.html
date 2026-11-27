@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HH RISK Consultants | Specialist Oil &amp; Gas Risk &amp; Insurance, Malaysia</title>
+<meta name="description" content="HH RISK Consultants, Kajang. Specialist general insurance for oil & gas contractors: Comprehensive General Liability, Drone (UAS) insurance, Contractor's All Risk and Workmen's Compensation. Since 2016.">
+<meta property="og:title" content="HH RISK Consultants | Specialist Oil & Gas Risk">
+<meta property="og:description" content="Cover for the risks other agents won't write. Oil & gas specialist lines, built around your principal's contract.">
+<meta property="og:image" content="media/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#070b12; --ink2:#0d1420; --ink3:#131c2b; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --tx:#e9edf3; --mut:#97a3b6; --dim:#5f6b7e;
+  --flare:#f0a23a; --flare2:#ffcf7a; --steel:#8fb3d9;
+  --paper:#f3f1ec; --pink:#11161f;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--tx);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--flare)}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--flare)}
+h1,h2,h3{font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.serif{font-family:var(--serif);font-weight:400}
+em.f{font-family:var(--serif);font-style:italic;color:var(--flare2)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+.nav.s{background:rgba(7,11,18,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:38px;height:38px;border:1px solid var(--flare);display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:500;color:var(--flare);letter-spacing:.05em}
+.logo b{display:block;font-weight:600;letter-spacing:.18em;font-size:14px}
+.logo small{display:block;color:var(--mut);font-size:10.5px;letter-spacing:.32em;text-transform:uppercase}
+.links{display:flex;gap:34px;font-size:14px;color:var(--mut)}
+.links a:hover{color:var(--tx)}
+.nr{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid var(--line2);font-family:var(--mono);font-size:11px}
+.lang button{background:none;border:0;color:var(--mut);padding:7px 10px;cursor:pointer;font:inherit;letter-spacing:.1em}
+.lang button.on{background:var(--tx);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;font-size:14px;font-weight:500;letter-spacing:.02em;border:1px solid transparent;cursor:pointer;transition:all .25s;font-family:var(--sans)}
+.btn-p{background:var(--flare);color:#140c02}
+.btn-p:hover{background:var(--flare2)}
+.btn-g{border-color:var(--line2);color:var(--tx);background:rgba(255,255,255,.03)}
+.btn-g:hover{border-color:var(--tx)}
+.btn .ar{transition:transform .25s}.btn:hover .ar{transform:translateX(4px)}
+.nav .btn{padding:11px 18px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(7,11,18,.55) 0%,rgba(7,11,18,.15) 30%,rgba(7,11,18,.55) 62%,rgba(7,11,18,.97) 100%),
+  linear-gradient(90deg,rgba(7,11,18,.75) 0%,rgba(7,11,18,0) 65%)}
+.grain{position:absolute;inset:0;z-index:1;opacity:.08;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:56px}
+.hero h1{font-family:var(--serif);font-size:clamp(46px,7.6vw,112px);max-width:14ch;margin:22px 0 26px}
+.hero h1 i{color:var(--flare2)}
+.hero p.lead{max-width:540px;color:#c9d2df;font-size:18px;font-weight:300}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid var(--line2)}
+.hstats div{padding:20px 22px 0 0}
+.hstats b{display:block;font-family:var(--serif);font-size:34px;font-weight:400;line-height:1}
+.hstats span{color:var(--mut);font-size:13px}
+.coord{position:absolute;right:28px;top:110px;z-index:2;text-align:right;color:var(--mut);line-height:1.9}
+.coord .live{display:inline-flex;align-items:center;gap:8px;color:var(--flare)}
+.coord .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--flare);box-shadow:0 0 0 0 rgba(240,162,58,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(240,162,58,0)}100%{box-shadow:0 0 0 0 rgba(240,162,58,0)}}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;background:var(--ink2)}
+.mq .t{display:flex;gap:56px;white-space:nowrap;padding:22px 0;animation:mq 38s linear infinite;width:max-content}
+.mq span{font-family:var(--serif);font-size:26px;color:#cfd6e0}
+.mq span::after{content:"✦";font-family:var(--sans);font-size:12px;color:var(--flare);margin-left:56px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.pad{padding:130px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:64px}
+.sh h2{font-family:var(--serif);font-size:clamp(38px,5vw,68px);margin-top:18px}
+.sh p{color:var(--mut);font-size:17px;max-width:470px;justify-self:end}
+
+/* lines */
+.lines{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.ln{background:var(--ink);position:relative;overflow:hidden;display:grid;grid-template-rows:280px auto;transition:background .4s}
+.ln:hover{background:var(--ink2)}
+.ln .im{position:relative;overflow:hidden}
+.ln .im img{width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.05);transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+.ln:hover .im img{transform:scale(1.1);filter:saturate(1) contrast(1.05)}
+.ln .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,18,0) 40%,rgba(7,11,18,.85))}
+.ln .no{position:absolute;z-index:2;left:30px;bottom:20px;color:var(--flare)}
+.ln .bd{padding:30px 30px 36px}
+.ln h3{font-family:var(--serif);font-size:36px;margin-bottom:12px}
+.ln p{color:var(--mut);font-size:15.5px;margin-bottom:20px}
+.ln ul{list-style:none;display:grid;gap:9px;margin-bottom:24px}
+.ln li{font-size:14.5px;padding-left:22px;position:relative;color:#d5dbe5}
+.ln li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:1px;background:var(--flare)}
+.ln .who{border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--mut)}
+.ln .who b{color:var(--tx);font-weight:500}
+.ln .q{margin-top:22px;font-size:14px;color:var(--flare);display:inline-flex;gap:8px;align-items:center;cursor:pointer;background:none;border:0;font-family:var(--sans)}
+
+/* contract */
+.contract{background:var(--paper);color:#0d121b}
+.contract .sh p{color:#4c5566}
+.contract .eyebrow{color:#b5651d}.contract .eyebrow::before{background:#b5651d}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #0d121b}
+.st{padding:34px 26px 10px 0;position:relative}
+.st .n{font-family:var(--mono);font-size:12px;color:#b5651d;letter-spacing:.14em}
+.st h4{font-family:var(--serif);font-size:28px;font-weight:400;margin:16px 0 10px;line-height:1.1}
+.st p{font-size:15px;color:#4c5566}
+.st::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;background:#b5651d;border-radius:50%}
+.quote-band{margin-top:80px;display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:#0d121b;color:var(--tx);overflow:hidden}
+.quote-band .tx{padding:56px}
+.quote-band blockquote{font-family:var(--serif);font-size:clamp(28px,3vw,40px);line-height:1.15}
+.quote-band blockquote i{color:var(--flare2)}
+.quote-band cite{display:block;margin-top:24px;font-style:normal;color:var(--mut);font-size:14px}
+.quote-band img{width:100%;height:100%;object-fit:cover;min-height:340px}
+
+/* sectors */
+.sectors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sc{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--line)}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sc:hover img{transform:scale(1.07)}
+.sc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,18,.1),rgba(7,11,18,.92))}
+.sc .c{position:absolute;z-index:2;left:26px;right:26px;bottom:26px}
+.sc h3{font-family:var(--serif);font-size:30px;margin:10px 0 8px}
+.sc p{color:#b9c3d1;font-size:14.5px}
+
+/* claims + specialist */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.split>div{background:var(--ink);padding:56px}
+.split h3{font-family:var(--serif);font-size:42px;margin:16px 0 18px}
+.split p{color:var(--mut)}
+.cl{list-style:none;margin-top:28px;display:grid;gap:0}
+.cl li{display:grid;grid-template-columns:54px 1fr;padding:18px 0;border-top:1px solid var(--line)}
+.cl li span{color:var(--flare)}
+.cl li b{font-weight:500;display:block}
+.cl li small{color:var(--mut);font-size:14px}
+.prof{display:flex;gap:26px;align-items:center;margin:30px 0}
+.mono-av{width:96px;height:96px;flex:none;border:1px solid var(--flare);display:grid;place-items:center;font-family:var(--serif);font-size:44px;color:var(--flare2);background:radial-gradient(circle at 30% 20%,rgba(240,162,58,.18),transparent 70%)}
+.prof b{font-size:20px;font-weight:500;display:block}
+.prof small{color:var(--mut)}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.creds div{border:1px solid var(--line);padding:16px}
+.creds b{font-family:var(--serif);font-size:28px;font-weight:400;display:block;line-height:1}
+.creds small{color:var(--mut);font-size:13px}
+
+/* also */
+.also{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.also>div{background:var(--ink2);padding:34px 30px}
+.also h4{font-family:var(--serif);font-size:26px;font-weight:400;margin-bottom:8px}
+.also p{color:var(--mut);font-size:14.5px}
+
+/* form */
+.qf{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.qf h2{font-family:var(--serif);font-size:clamp(40px,5vw,64px);margin:18px 0 20px}
+.qf .side p{color:var(--mut);margin-bottom:26px}
+.qf .side .pt{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line);font-size:15px}
+.qf .side .pt span{color:var(--flare)}
+form{background:var(--ink2);border:1px solid var(--line);padding:40px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fg{margin-bottom:20px}
+label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:9px}
+input,select,textarea{width:100%;background:var(--ink);border:1px solid var(--line2);color:var(--tx);padding:14px 15px;font:15px var(--sans);outline:none;transition:border-color .2s;border-radius:0;appearance:none}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--mut) 50%),linear-gradient(135deg,var(--mut) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{border-color:var(--flare)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;cursor:pointer;font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--tx);border:1px solid var(--line2);padding:10px 14px;transition:all .2s}
+.chips input{display:none}
+.chips input:checked+span{color:#140c02}
+.chips label:has(input:checked){background:var(--flare);border-color:var(--flare);color:#140c02}
+.fnote{font-size:13px;color:var(--dim);margin-top:14px}
+.err{color:#ff8a7a;font-size:13.5px;margin-top:12px;display:none}
+
+/* faq */
+.faq{max-width:900px}
+details{border-top:1px solid var(--line);padding:24px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-family:var(--serif);font-size:26px;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-family:var(--sans);color:var(--flare);font-weight:300}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:14px;max-width:760px}
+
+/* cta band */
+.band{position:relative;overflow:hidden;padding:150px 0;text-align:center}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:rgba(7,11,18,.72)}
+.band .wrap{position:relative;z-index:2}
+.band h2{font-family:var(--serif);font-size:clamp(42px,6vw,84px);max-width:16ch;margin:20px auto 36px}
+
+footer{border-top:1px solid var(--line);padding:56px 0 110px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer .cr{color:var(--dim);font-size:12.5px;margin-top:8px}
+
+.wa-fab{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.mbar{display:none}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .links{display:none}
+  .sh,.qf,.quote-band,.split{grid-template-columns:1fr}
+  .sh p{justify-self:start}
+  .lines{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .sectors{grid-template-columns:1fr 1fr}
+  .also{grid-template-columns:1fr 1fr}
+  .coord{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .pad{padding:88px 0}
+  .nav .btn{display:none}
+  .hero .wrap{padding-bottom:96px}
+  .hero p.lead{font-size:16.5px}
+  .hstats{grid-template-columns:1fr 1fr;margin-top:40px}
+  .hstats b{font-size:28px}
+  .steps,.sectors,.also,.fr,.creds{grid-template-columns:1fr}
+  .sc{aspect-ratio:5/4}
+  .split>div,.quote-band .tx,form{padding:30px 22px}
+  .ln{grid-template-rows:210px auto}
+  .ln .bd{padding:24px 22px 30px}
+  summary{font-size:22px}
+  .wa-fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(7,11,18,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .mbar .btn{justify-content:center;padding:13px 10px}
+}
+@media (prefers-reduced-motion:reduce){.mq .t{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="mark">HH</span><span><b>HH RISK</b><small>Consultants</small></span></a>
+    <nav class="links">
+      <a href="#lines" data-ms="Perlindungan">Specialist lines</a>
+      <a href="#contract" data-ms="Kontrak">Contract cover</a>
+      <a href="#sectors" data-ms="Sektor">Sectors</a>
+      <a href="#claims" data-ms="Tuntutan">Claims</a>
+    </nav>
+    <div class="nr">
+      <div class="lang" role="group" aria-label="Language"><button class="on" data-l="en">EN</button><button data-l="ms">BM</button></div>
+      <a href="#quote" class="btn btn-p"><span data-ms="Minta sebut harga">Request a quote</span> <span class="ar">→</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="poster" src="media/hero.jpg" alt="">
+  <video id="hv" autoplay muted loop playsinline preload="auto" poster="media/hero.jpg"></video>
+  <div class="grain"></div>
+  <div class="coord mono">
+    <div class="live" data-ms="Kajang · Selangor">Kajang · Selangor</div>
+    <div>3.0° N · 101.8° E</div>
+    <div data-ms="Sejak 2016">Est. 2016</div>
+  </div>
+  <div class="wrap">
+    <span class="eyebrow mono rv" data-ms="Risiko &amp; insurans pakar · Minyak &amp; gas">Specialist risk &amp; insurance · Oil &amp; gas</span>
+    <h1 class="rv" data-ms="Perlindungan untuk risiko yang <i>orang lain tak sanggup</i> tanggung.">Cover for the risks <i>others won't write.</i></h1>
+    <p class="lead rv" data-ms="HH RISK menyusun perlindungan insurans am untuk kontraktor dan operator minyak &amp; gas: liabiliti, drone, projek dan pekerja, disusun ikut syarat kontrak principal anda.">HH RISK arranges general insurance for oil &amp; gas contractors and operators: liability, drones, projects and workforce, structured around your principal's contract requirements.</p>
+    <div class="cta rv">
+      <a href="#quote" class="btn btn-p"><span data-ms="Minta sebut harga">Request a quote</span> <span class="ar">→</span></a>
+      <a href="#lines" class="btn btn-g" data-ms="Lihat perlindungan pakar">Explore specialist lines</a>
+    </div>
+    <div class="hstats rv">
+      <div><b>2016</b><span data-ms="Menguruskan risiko sejak">Managing risk since</span></div>
+      <div><b>4</b><span data-ms="Perlindungan pakar utama">Core specialist lines</span></div>
+      <div><b>O&amp;G</b><span data-ms="Fokus kontraktor minyak &amp; gas">Oil &amp; gas contractor focus</span></div>
+      <div><b>1:1</b><span data-ms="Terus dengan pakar, bukan call centre">Direct to a specialist, not a call centre</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="t">
+  <span>Upstream services</span><span>Offshore support</span><span>Downstream &amp; petrochemical</span><span>Fabrication &amp; welding</span><span>Drone inspection</span><span>Engineering contractors</span>
+  <span>Upstream services</span><span>Offshore support</span><span>Downstream &amp; petrochemical</span><span>Fabrication &amp; welding</span><span>Drone inspection</span><span>Engineering contractors</span>
+</div></div>
+
+<section class="pad" id="lines">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow mono" data-ms="Perlindungan pakar">Specialist lines</span>
+        <h2 class="rv" data-ms="Empat perlindungan yang <em class='f'>jarang</em> ditawarkan ejen.">Four lines most agents <em class="f">don't</em> offer.</h2></div>
+      <p class="rv" data-ms="Perlindungan ini biasanya hanya ditawarkan terus oleh syarikat insurans. Kami bawa kepakaran yang sama terus kepada kontraktor, dengan layanan peribadi.">These covers are usually only offered directly by insurers. We bring the same expertise straight to contractors, with one specialist handling your account end to end.</p>
+    </div>
+    <div class="lines">
+      <article class="ln rv">
+        <div class="im"><img src="media/plant-night.jpg" alt="Petrochemical plant at night" loading="lazy"><span class="no mono">01 / Liability</span></div>
+        <div class="bd">
+          <h3>Comprehensive General Liability</h3>
+          <p data-ms="Melindungi syarikat anda daripada tuntutan pihak ketiga atas kecederaan atau kerosakan harta semasa operasi di tapak.">Protects your company against third-party claims for bodily injury and property damage arising from your operations on site.</p>
+          <ul>
+            <li data-ms="Kecederaan badan &amp; kerosakan harta pihak ketiga">Third-party bodily injury &amp; property damage</li>
+            <li data-ms="Operasi di darat dan luar pesisir">Onshore and offshore operations</li>
+            <li data-ms="Had liabiliti ikut syarat kontrak">Limits set to your contract requirements</li>
+          </ul>
+          <div class="who"><b data-ms="Siapa perlu:">Who needs it:</b> <span data-ms="kontraktor servis, vendor berdaftar, syarikat fabrikasi.">service contractors, registered vendors, fabrication yards.</span></div>
+          <button class="q" data-p="Comprehensive General Liability"><span data-ms="Sebut harga CGL">Quote this cover</span> →</button>
+        </div>
+      </article>
+      <article class="ln rv">
+        <div class="im"><img src="media/drone.jpg" alt="Inspection drone in flight" loading="lazy"><span class="no mono">02 / Aviation</span></div>
+        <div class="bd">
+          <h3 data-ms="Insurans Drone (UAS)">Drone (UAS) Insurance</h3>
+          <p data-ms="Untuk operator drone yang buat pemeriksaan aset, pemetaan dan pemantauan di loji, saluran paip dan pelantar.">For operators running asset inspection, mapping and monitoring over plants, pipelines and platforms.</p>
+          <ul>
+            <li data-ms="Liabiliti pihak ketiga">Third-party liability</li>
+            <li data-ms="Kerosakan fizikal drone &amp; peralatan (hull)">Physical damage to drone &amp; payload (hull)</li>
+            <li data-ms="Sesuai untuk operasi komersial">Structured for commercial operations</li>
+          </ul>
+          <div class="who"><b data-ms="Siapa perlu:">Who needs it:</b> <span data-ms="syarikat pemeriksaan, juru ukur, kontraktor NDT.">inspection firms, surveyors, NDT contractors.</span></div>
+          <button class="q" data-p="Drone (UAS) Insurance"><span data-ms="Sebut harga drone">Quote this cover</span> →</button>
+        </div>
+      </article>
+      <article class="ln rv">
+        <div class="im"><img src="media/refinery.jpg" alt="Refinery from above" loading="lazy"><span class="no mono">03 / Projects</span></div>
+        <div class="bd">
+          <h3>Contractor's All Risk</h3>
+          <p data-ms="Melindungi kerja projek, bahan dan loji pembinaan daripada kerosakan fizikal sepanjang tempoh kontrak.">Covers contract works, materials and construction plant against physical loss or damage for the life of the project.</p>
+          <ul>
+            <li data-ms="Kerja kontrak &amp; bahan di tapak">Contract works &amp; materials on site</li>
+            <li data-ms="Liabiliti pihak ketiga (seksyen II)">Third-party liability (Section II)</li>
+            <li data-ms="Tempoh ikut jadual projek">Period aligned to your project schedule</li>
+          </ul>
+          <div class="who"><b data-ms="Siapa perlu:">Who needs it:</b> <span data-ms="kontraktor EPCC, kejuruteraan dan penyelenggaraan.">EPCC, engineering and maintenance contractors.</span></div>
+          <button class="q" data-p="Contractor's All Risk"><span data-ms="Sebut harga CAR">Quote this cover</span> →</button>
+        </div>
+      </article>
+      <article class="ln rv">
+        <div class="im"><img src="media/welding.jpg" alt="Workers welding heavy metal" loading="lazy"><span class="no mono">04 / Workforce</span></div>
+        <div class="bd">
+          <h3 data-ms="Pampasan Pekerja &amp; Liabiliti Majikan">Workmen's Compensation &amp; Employer's Liability</h3>
+          <p data-ms="Melindungi pekerja anda dan syarikat jika berlaku kemalangan semasa bekerja, termasuk pekerja asing.">Protects your crew and your company when accidents happen at work, including foreign workers.</p>
+          <ul>
+            <li data-ms="Pampasan kecederaan &amp; kematian">Injury &amp; death compensation</li>
+            <li data-ms="Liabiliti majikan di sisi undang-undang">Employer's legal liability</li>
+            <li data-ms="Polisi ikut kontrak atau tahunan">Contract-specific or annual cover</li>
+          </ul>
+          <div class="who"><b data-ms="Siapa perlu:">Who needs it:</b> <span data-ms="mana-mana kontraktor yang hantar pekerja ke tapak.">any contractor deploying crew to site.</span></div>
+          <button class="q" data-p="Workmen's Compensation & Employer's Liability"><span data-ms="Sebut harga WC/EL">Quote this cover</span> →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pad contract" id="contract">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow mono" data-ms="Perlindungan ikut kontrak">Contract-ready cover</span>
+        <h2 class="rv" data-ms="Disusun ikut kontrak <em class='f' style='color:#b5651d'>principal</em> anda.">Built around your <em class="f" style="color:#b5651d">principal's</em> contract.</h2></div>
+      <p class="rv" data-ms="Kontrak minyak &amp; gas datang dengan klausa insurans yang ketat. Kami baca klausa itu dahulu, kemudian susun polisi yang memenuhinya, supaya sijil anda diterima pada kali pertama.">Oil &amp; gas contracts come with strict insurance clauses. We read the clause first, then structure cover that meets it, so your certificate is accepted the first time.</p>
+    </div>
+    <div class="steps">
+      <div class="st rv"><span class="n">STEP 01</span><h4 data-ms="Hantar klausa insurans">Send the insurance clause</h4><p data-ms="Kongsi bahagian insurans dalam kontrak atau LOA anda melalui WhatsApp.">Share the insurance section of your contract or LOA over WhatsApp.</p></div>
+      <div class="st rv"><span class="n">STEP 02</span><h4 data-ms="Kami semak syarat">We review the requirements</h4><p data-ms="Had liabiliti, nama insured bersama, waiver of subrogation dan tempoh, semuanya disemak.">Limits, additional insured, waiver of subrogation and period, all checked.</p></div>
+      <div class="st rv"><span class="n">STEP 03</span><h4 data-ms="Perlindungan disusun">Cover is placed</h4><p data-ms="Kami dapatkan sebut harga dan susun polisi yang padan dengan kontrak.">We source quotations and arrange a policy that matches the contract.</p></div>
+      <div class="st rv"><span class="n">STEP 04</span><h4 data-ms="Sijil sedia dihantar">Certificate ready to submit</h4><p data-ms="Sijil insurans sedia untuk dihantar kepada principal sebelum mobilisasi.">Certificate of insurance ready for your principal before mobilisation.</p></div>
+    </div>
+    <div class="quote-band rv">
+      <div class="tx">
+        <span class="eyebrow mono" data-ms="Pendekatan kami">Our approach</span>
+        <blockquote style="margin-top:22px" data-ms="“Kami tak jual semua jenis polisi. Kami fokus pada <i>risiko yang kami faham</i>, dan buat dengan betul.”">“We don't sell every policy. We focus on <i>the risks we understand</i>, and we do them properly.”</blockquote>
+      </div>
+      <img src="media/specialist.jpg" alt="Engineer walking through control room" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="sectors">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="eyebrow mono" data-ms="Sektor">Sectors we serve</span>
+        <h2 class="rv" data-ms="Dari pelantar ke <em class='f'>loji</em>.">From platform to <em class="f">plant</em>.</h2></div>
+      <p class="rv" data-ms="Kami bekerja dengan syarikat yang menyokong rantaian minyak &amp; gas, dari servis luar pesisir hingga fabrikasi di darat.">We work with the companies that keep the oil &amp; gas value chain running, from offshore support to onshore fabrication.</p>
+    </div>
+    <div class="sectors">
+      <div class="sc rv"><img src="media/marine.jpg" alt="" loading="lazy"><div class="c"><span class="mono" style="color:var(--flare)">Offshore</span><h3 data-ms="Sokongan luar pesisir">Offshore support</h3><p data-ms="Vendor dan kontraktor yang menghantar pekerja dan peralatan ke luar pesisir.">Vendors and contractors mobilising crew and equipment offshore.</p></div></div>
+      <div class="sc rv"><img src="media/hero.jpg" alt="" loading="lazy"><div class="c"><span class="mono" style="color:var(--flare)">Downstream</span><h3 data-ms="Loji &amp; petrokimia">Plant &amp; petrochemical</h3><p data-ms="Penyelenggaraan, shutdown dan kerja kejuruteraan di loji.">Maintenance, turnaround and engineering works inside the fence.</p></div></div>
+      <div class="sc rv"><img src="media/port.jpg" alt="" loading="lazy"><div class="c"><span class="mono" style="color:var(--flare)">Logistics</span><h3 data-ms="Pangkalan &amp; logistik">Supply base &amp; logistics</h3><p data-ms="Syarikat yang mengurus kargo, gudang dan pengangkutan untuk projek tenaga.">Firms moving cargo, storage and transport for energy projects.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="claims" style="padding-top:0">
+  <div class="wrap">
+    <div class="split">
+      <div class="rv">
+        <span class="eyebrow mono" data-ms="Tuntutan">Claims support</span>
+        <h3 data-ms="Bila berlaku, kami di sisi anda.">When it happens, we're with you.</h3>
+        <p data-ms="Tuntutan ialah ujian sebenar sesuatu polisi. Kami bantu dari laporan pertama hingga penyelesaian.">A claim is the real test of a policy. We stay with you from first notice to settlement.</p>
+        <ul class="cl">
+          <li><span class="mono">01</span><div><b data-ms="Lapor terus kepada kami">Notify us directly</b><small data-ms="Satu mesej WhatsApp, bukan menunggu talian.">One WhatsApp message, no hotline queue.</small></div></li>
+          <li><span class="mono">02</span><div><b data-ms="Dokumen disusun">Documents organised</b><small data-ms="Kami beritahu apa yang perlu dan semak sebelum dihantar.">We tell you what's needed and check it before submission.</small></div></li>
+          <li><span class="mono">03</span><div><b data-ms="Susulan dengan penanggung insurans">Follow-up with the insurer</b><small data-ms="Kami kejar status supaya anda boleh fokus pada operasi.">We chase progress so you can stay on operations.</small></div></li>
+        </ul>
+      </div>
+      <div class="rv">
+        <span class="eyebrow mono" data-ms="Pakar anda">Your specialist</span>
+        <div class="prof"><div class="mono-av">H</div><div><b>Hisham</b><small data-ms="Pakar risiko minyak &amp; gas · HH RISK Consultants">Oil &amp; gas risk specialist · HH RISK Consultants</small></div></div>
+        <p data-ms="Anda berurusan terus dengan pakar yang sama dari sebut harga hingga tuntutan. Tiada pusat panggilan, tiada pemindahan dari satu orang ke orang lain.">You deal with the same specialist from quotation to claim. No call centre, no being passed between departments.</p>
+        <div class="creds" style="margin-top:28px">
+          <div><b>2016</b><small data-ms="Mula di Kajang">Founded in Kajang</small></div>
+          <div><b>O&amp;G</b><small data-ms="Fokus insurans am">General insurance focus</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:130px">
+  <div class="wrap">
+    <div class="also">
+      <div><span class="eyebrow mono" data-ms="Juga ditawarkan">Also available</span><h4 style="margin-top:16px" data-ms="Insurans am untuk perniagaan &amp; keluarga">General cover for business &amp; family</h4></div>
+      <div><h4 data-ms="Motor &amp; kenderaan">Motor &amp; fleet</h4><p data-ms="Kereta, motosikal dan kenderaan syarikat, termasuk renew roadtax.">Cars, motorcycles and company vehicles, with road tax renewal.</p></div>
+      <div><h4 data-ms="Kebakaran &amp; harta">Fire &amp; property</h4><p data-ms="Pejabat, gudang dan kedai daripada kebakaran dan bencana.">Offices, warehouses and premises against fire and allied perils.</p></div>
+      <div><h4 data-ms="Lain-lain">Other general lines</h4><p data-ms="Beritahu kami keperluan anda, kami cadangkan perlindungan yang sesuai.">Tell us what you need and we'll recommend suitable cover.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="quote" style="background:var(--ink2);border-top:1px solid var(--line)">
+  <div class="wrap qf">
+    <div class="side">
+      <span class="eyebrow mono" data-ms="Sebut harga">Request a quote</span>
+      <h2 class="rv" data-ms="Beritahu kami tentang <em class='f'>projek</em> anda.">Tell us about your <em class="f">project</em>.</h2>
+      <p data-ms="Isi butiran asas. Mesej lengkap terus masuk WhatsApp Hisham, supaya sebut harga boleh disediakan tanpa banyak soal jawab.">Share the basics. A complete brief goes straight to Hisham on WhatsApp, so your quotation can be prepared without back-and-forth.</p>
+      <div class="pt"><span>→</span><span data-ms="Balasan pada hari bekerja yang sama">Same-business-day response</span></div>
+      <div class="pt"><span>→</span><span data-ms="Semakan klausa kontrak tanpa caj">Contract clause review at no charge</span></div>
+      <div class="pt"><span>→</span><span data-ms="Maklumat anda hanya untuk tujuan sebut harga">Your details are used only to prepare your quote</span></div>
+    </div>
+    <form id="f" novalidate>
+      <div class="fr">
+        <div class="fg"><label for="co" data-ms="Nama syarikat">Company name</label><input id="co" required></div>
+        <div class="fg"><label for="nm" data-ms="Nama anda">Your name</label><input id="nm" required></div>
+      </div>
+      <div class="fg"><label data-ms="Perlindungan diperlukan">Cover required</label>
+        <div class="chips" id="cv">
+          <label><input type="checkbox" value="Comprehensive General Liability"><span>CGL</span></label>
+          <label><input type="checkbox" value="Drone (UAS) Insurance"><span data-ms="Drone">Drone (UAS)</span></label>
+          <label><input type="checkbox" value="Contractor's All Risk"><span>Contractor's All Risk</span></label>
+          <label><input type="checkbox" value="Workmen's Compensation & Employer's Liability"><span>WC / EL</span></label>
+          <label><input type="checkbox" value="Motor / fleet"><span data-ms="Motor">Motor / fleet</span></label>
+          <label><input type="checkbox" value="Fire & property"><span data-ms="Kebakaran">Fire &amp; property</span></label>
+        </div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label for="sec" data-ms="Sektor">Sector</label>
+          <select id="sec">
+            <option>Offshore support</option><option>Downstream / plant</option><option>Fabrication &amp; welding</option><option>Drone / inspection</option><option>Engineering / EPCC</option><option>Logistics</option><option>Other</option>
+          </select></div>
+        <div class="fg"><label for="pr" data-ms="Principal / klien (jika ada)">Principal / client (if any)</label><input id="pr" placeholder="e.g. PETRONAS, Shell, ExxonMobil"></div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label for="val" data-ms="Nilai kontrak">Contract value</label>
+          <select id="val"><option>Below RM 500k</option><option>RM 500k – 2m</option><option>RM 2m – 10m</option><option>Above RM 10m</option><option>Not sure</option></select></div>
+        <div class="fg"><label for="dt" data-ms="Tarikh mula diperlukan">Cover needed from</label><input id="dt" type="date"></div>
+      </div>
+      <div class="fg"><label for="nt" data-ms="Nota (bilangan pekerja, lokasi, had liabiliti)">Notes (crew size, location, required limits)</label><textarea id="nt" rows="3"></textarea></div>
+      <button class="btn btn-p" type="submit" style="width:100%;justify-content:center"><span data-ms="Hantar ke WhatsApp">Send brief via WhatsApp</span> <span class="ar">→</span></button>
+      <div class="err" id="er" data-ms="Sila isi nama syarikat, nama anda dan pilih sekurang-kurangnya satu perlindungan.">Please fill in company, your name and choose at least one cover.</div>
+      <p class="fnote" data-ms="Butang ini membuka WhatsApp dengan mesej lengkap. Anda boleh semak sebelum hantar.">This opens WhatsApp with your brief pre-filled. You can review it before sending.</p>
+    </form>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="sh" style="margin-bottom:40px"><div><span class="eyebrow mono" data-ms="Soalan lazim">FAQ</span><h2 class="rv" data-ms="Soalan <em class='f'>lazim</em>.">Common <em class="f">questions</em>.</h2></div></div>
+    <div class="faq">
+      <details><summary data-ms="Bolehkah polisi disusun ikut syarat kontrak principal?">Can you match my principal's contract requirements?</summary><p data-ms="Boleh. Hantar klausa insurans dalam kontrak anda, kami semak had, insured bersama dan syarat lain sebelum menyusun polisi.">Yes. Send the insurance clause from your contract and we'll check limits, additional insured and other conditions before arranging cover.</p></details>
+      <details><summary data-ms="Adakah insurans drone wajib di Malaysia?">Is drone insurance mandatory in Malaysia?</summary><p data-ms="Untuk operasi komersial, liabiliti pihak ketiga sangat disyorkan dan sering diminta oleh klien serta dalam syarat permit. Kami bantu anda menilai keperluan ikut jenis operasi.">For commercial operations, third-party liability is strongly recommended and is often requested by clients and permit conditions. We'll help you assess what your operation needs.</p></details>
+      <details><summary data-ms="Berapa lama untuk dapat sebut harga?">How long does a quotation take?</summary><p data-ms="Bergantung pada jenis risiko. Perlindungan standard biasanya lebih cepat; risiko khusus perlu maklumat lanjut dan disemak penanggung insurans.">It depends on the risk. Standard covers are quicker; specialist risks need more detail and underwriter review. We'll give you a clear timeline after the first brief.</p></details>
+      <details><summary data-ms="Adakah anda juga uruskan insurans kenderaan?">Do you also handle motor insurance?</summary><p data-ms="Ya. Kami juga uruskan insurans motor, kenderaan syarikat dan kebakaran sebagai perlindungan sampingan.">Yes. Motor, company fleet and fire cover are available alongside our specialist lines.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <img src="media/plant-night.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <span class="eyebrow mono" data-ms="Mula hari ini">Start today</span>
+    <h2 data-ms="Mobilisasi seterusnya, <em class='f'>dilindungi dengan betul</em>.">Your next mobilisation, <em class="f">properly covered</em>.</h2>
+    <a href="#quote" class="btn btn-p"><span data-ms="Minta sebut harga">Request a quote</span> <span class="ar">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a href="#top" class="logo"><span class="mark">HH</span><span><b>HH RISK</b><small>Consultants</small></span></a>
+      <p class="cr" style="margin-top:18px">© 2026 HH RISK Consultants · Kajang, Selangor</p></div>
+    <div><p class="mono" style="color:var(--flare);margin-bottom:10px">Contact</p><p>WhatsApp +60 14-813 2590</p><p>Kajang, Selangor, Malaysia</p></div>
+    <div><p class="mono" style="color:var(--flare);margin-bottom:10px">Specialist lines</p><p>Comprehensive General Liability</p><p>Drone (UAS) Insurance</p><p>Contractor's All Risk</p><p>WC / Employer's Liability</p></div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/60148132590" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg></a>
+<div class="mbar"><a href="https://wa.me/60148132590" class="btn btn-g">WhatsApp</a><a href="#quote" class="btn btn-p" data-ms="Sebut harga">Request quote</a></div>
+
+<script>
+// hero video: pilih saiz ikut skrin
+const hv=document.getElementById('hv');
+hv.src = matchMedia('(max-width:640px)').matches ? 'media/hero-m.mp4' : 'media/hero.mp4';
+hv.play().catch(()=>{});
+// nav
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// bahasa
+const T=[...document.querySelectorAll('[data-ms]')];T.forEach(el=>el.dataset.en=el.innerHTML);
+function setL(l){T.forEach(el=>el.innerHTML=l==='ms'?el.dataset.ms:el.dataset.en);document.documentElement.lang=l==='ms'?'ms':'en';
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.hhl=l}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+try{if(localStorage.hhl==='ms')setL('ms')}catch(e){}
+// butang produk -> isi borang
+document.querySelectorAll('.q').forEach(b=>b.onclick=()=>{document.querySelectorAll('#cv input').forEach(i=>{if(i.value===b.dataset.p)i.checked=true});document.getElementById('quote').scrollIntoView({behavior:'smooth'})});
+// borang -> WhatsApp
+document.getElementById('f').onsubmit=e=>{e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const cv=[...document.querySelectorAll('#cv input:checked')].map(i=>i.value);
+  const er=document.getElementById('er');
+  if(!v('co')||!v('nm')||!cv.length){er.style.display='block';return}er.style.display='none';
+  let d=v('dt');if(d){const x=new Date(d);d=x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
+  const m=['*Quote request · HH RISK website*','','Company: '+v('co'),'Name: '+v('nm'),'Cover: '+cv.join(', '),'Sector: '+v('sec'),
+    v('pr')?'Principal: '+v('pr'):'', 'Contract value: '+v('val'), d?'Cover from: '+d:'', v('nt')?'Notes: '+v('nt'):''].filter(Boolean).join('\n');
+  window.open('https://wa.me/60148132590?text='+encodeURIComponent(m),'_blank');
+};
+</script>
+</body>
+</html>
