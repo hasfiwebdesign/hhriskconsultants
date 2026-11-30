@@ -499,7 +499,9 @@ footer .cr{color:var(--dim);font-size:12.5px;margin-top:8px}
           <select id="val"><option>Below RM 500k</option><option>RM 500k – 2m</option><option>RM 2m – 10m</option><option>Above RM 10m</option><option>Not sure</option></select></div>
         <div class="fg"><label for="dt" data-ms="Tarikh mula diperlukan">Cover needed from</label><input id="dt" type="date"></div>
       </div>
-      <div class="fg"><label for="nt" data-ms="Nota (bilangan pekerja, lokasi, had liabiliti)">Notes (crew size, location, required limits)</label><textarea id="nt" rows="3"></textarea></div>
+      <div class="fg"><label for="lol" data-ms="Had liabiliti (limit of liability)">Limit of liability</label>
+        <select id="lol"><option>As required by contract</option><option>RM 1m</option><option>RM 2m</option><option>RM 5m</option><option>RM 10m</option><option>Above RM 10m</option><option>Not sure</option></select></div>
+      <div class="fg"><label for="nt" data-ms="Nota (bilangan pekerja, lokasi)">Notes (crew size, location)</label><textarea id="nt" rows="3"></textarea></div>
       <button class="btn btn-p" type="submit" style="width:100%;justify-content:center"><span data-ms="Hantar ke WhatsApp">Send brief via WhatsApp</span> <span class="ar">→</span></button>
       <div class="err" id="er" data-ms="Sila isi nama syarikat, nama anda dan pilih sekurang-kurangnya satu perlindungan.">Please fill in company, your name and choose at least one cover.</div>
       <p class="fnote" data-ms="Butang ini membuka WhatsApp dengan mesej lengkap. Anda boleh semak sebelum hantar.">This opens WhatsApp with your brief pre-filled. You can review it before sending.</p>
@@ -567,7 +569,7 @@ document.getElementById('f').onsubmit=e=>{e.preventDefault();
   if(!v('co')||!v('nm')||!cv.length){er.style.display='block';return}er.style.display='none';
   let d=v('dt');if(d){const x=new Date(d);d=x.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
   const m=['*Quote request · HH RISK website*','','Company: '+v('co'),'Name: '+v('nm'),'Cover: '+cv.join(', '),'Sector: '+v('sec'),
-    v('pr')?'Principal: '+v('pr'):'', 'Contract value: '+v('val'), d?'Cover from: '+d:'', v('nt')?'Notes: '+v('nt'):''].filter(Boolean).join('\n');
+    v('pr')?'Principal: '+v('pr'):'', 'Contract value: '+v('val'), 'Limit of liability: '+v('lol'), d?'Cover from: '+d:'', v('nt')?'Notes: '+v('nt'):''].filter(Boolean).join('\n');
   window.open('https://wa.me/60148132590?text='+encodeURIComponent(m),'_blank');
 };
 </script>
