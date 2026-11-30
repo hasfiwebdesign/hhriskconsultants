@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HH RISK Consultants · Your risk we manage</title>
+<meta name="description" content="HH RISK Consultants, Bandar Puteri Bangi. Contract-ready general insurance for oil & gas contractors and businesses, plus motor, road tax, travel and umrah cover for individuals.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D1B2E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --ink:#0D1B2E; --red:#C0262D; --red-d:#8E1A20; --blue:#1468B0; --blue-d:#0C4A80;
+  --steel:#5E6B7D; --line:#D9DEE5; --white:#fff;
+  --f:'Archivo',system-ui,sans-serif;
+  --w:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f);font-stretch:100%;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.cond{font-stretch:68%;font-weight:800;text-transform:uppercase;letter-spacing:-.005em;line-height:.92}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15.5px/1 var(--f);padding:16px 24px;border-radius:2px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.btn-w{background:#fff;color:var(--ink)}.btn-w:hover{background:var(--ink);color:#fff}
+.btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--red)}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+
+/* bar atas: pilih jenis pelanggan */
+.aud{background:var(--ink);color:#fff;font-size:14px}
+.aud .wrap{display:flex;align-items:center;gap:26px;height:42px}
+.aud a{text-decoration:none;opacity:.75}.aud a:hover{opacity:1}
+.aud a.c{opacity:1;box-shadow:inset 0 -3px 0 var(--red)}.aud a.i{opacity:1;box-shadow:inset 0 -3px 0 var(--blue)}
+.aud .sp{flex:1}
+.aud .ph{opacity:1;font-weight:600}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,247,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;height:74px;gap:34px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:46px;width:auto}
+.brand b{display:block;font-stretch:68%;font-weight:800;font-size:22px;line-height:1;text-transform:uppercase}
+.brand small{display:block;font-size:11.5px;color:var(--steel);letter-spacing:.06em;margin-top:3px}
+.nav nav{display:flex;gap:28px;margin-left:auto;font-weight:500;font-size:15.5px}
+.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--red)}
+.nav .btn{padding:13px 20px}
+
+/* HERO: perisai dibelah dua */
+.split{display:flex;min-height:calc(100svh - 116px);position:relative;overflow:hidden;background:var(--ink)}
+.pane{flex:1 1 0;position:relative;color:#fff;display:flex;align-items:flex-end;padding:56px 56px 64px;transition:flex-grow .6s cubic-bezier(.2,.7,.2,1);overflow:hidden;isolation:isolate}
+.pane.c{background:var(--red)}.pane.i{background:var(--blue);justify-content:flex-end;text-align:right}
+.pane .ph{position:absolute;inset:0;z-index:-1;opacity:.28;mix-blend-mode:multiply;background-size:cover;background-position:center;filter:grayscale(1) contrast(1.15)}
+.pane.c .ph{background-image:url(../media/plant-night.jpg)}
+.pane .in{max-width:520px}
+.pane .k{display:inline-block;font-weight:600;font-size:15px;padding:7px 14px;border-radius:2px;background:rgba(255,255,255,.14);margin-bottom:22px}
+.pane h1,.pane h2{font-size:clamp(46px,6.2vw,96px)}
+.pane p{font-size:18px;opacity:.92;margin:22px 0 30px;max-width:44ch}
+.pane.i p{margin-left:auto}
+.pane ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px}
+.pane.i ul{justify-content:flex-end}
+.pane li{font-size:14px;font-weight:500;padding:6px 12px;border:1px solid rgba(255,255,255,.4);border-radius:2px}
+.pane .acts{display:flex;gap:12px;flex-wrap:wrap}.pane.i .acts{justify-content:flex-end}
+.plate{background:none;border:0;padding:0;max-width:460px;margin-left:auto;text-align:left}
+.plate label{color:#fff;font-size:15px}
+.plate div{display:flex;background:#fff;border-radius:2px;padding:5px}
+.plate input{border:0;background:#fff;font-weight:600;font-size:17px;letter-spacing:.04em;text-transform:uppercase;flex:1;min-width:0}
+.plate input::placeholder{text-transform:none;letter-spacing:0;font-weight:400}
+.plate .btn{background:var(--ink);color:#fff;flex:none;width:auto;padding:15px 22px}.plate .btn:hover{background:var(--red)}
+@media (hover:hover) and (min-width:981px){.pane:hover{flex-grow:1.45}}
+.seam{position:absolute;left:50%;top:50%;transform:translate(-50%,-62%);z-index:3;width:150px;pointer-events:none;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+.seam .sh{background:#fff;border-radius:6px;padding:20px 18px 14px}
+.seam .sh img{width:100%}
+/* satu detik masuk: dua belah perisai terbuka dari garis tengah */
+@media (prefers-reduced-motion:no-preference){
+  .pane.c{animation:inL .9s cubic-bezier(.2,.7,.2,1) both}.pane.i{animation:inR .9s cubic-bezier(.2,.7,.2,1) both}
+  .seam{animation:seam .7s .55s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes inL{from{transform:translateX(-6%);opacity:.0}}@keyframes inR{from{transform:translateX(6%);opacity:0}}
+  @keyframes seam{from{opacity:0;transform:translate(-50%,-52%) scale(.9)}}
+}
+
+/* bukti */
+.proof{background:#fff;border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:stretch}
+.proof .t{padding:34px 28px 34px 0;font-size:clamp(26px,2.6vw,36px)}
+.proof .s{padding:30px 26px;border-left:1px solid var(--line)}
+.proof .s b{display:block;font-stretch:68%;font-weight:800;font-size:40px;line-height:1}
+.proof .s span{color:var(--steel);font-size:14.5px}
+
+/* seksyen */
+section.pad{padding:110px 0}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:54px}
+.hd h2{font-size:clamp(40px,5vw,72px)}
+.hd p{color:var(--steel);font-size:18px;max-width:52ch}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-bottom:18px}
+.tag i{width:14px;height:14px;border-radius:1px;display:inline-block}
+.tag.c i{background:var(--red)}.tag.i i{background:var(--blue)}
+
+/* indeks perlindungan korporat */
+.idx{border-top:2px solid var(--ink)}
+.idx details{border-bottom:1px solid var(--line)}
+.idx summary{list-style:none;display:grid;grid-template-columns:1.25fr 1fr 40px;gap:24px;align-items:center;padding:26px 0;cursor:pointer}
+.idx summary::-webkit-details-marker{display:none}
+.idx summary h3{font-size:clamp(24px,2.4vw,34px);font-stretch:68%;font-weight:800;text-transform:uppercase;line-height:1}
+.idx summary span{color:var(--steel);font-size:15.5px}
+.idx summary .pl{width:40px;height:40px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px;transition:transform .3s,background .2s}
+.idx details[open] .pl{transform:rotate(45deg);background:var(--red);border-color:var(--red);color:#fff}
+.idx summary:hover h3{color:var(--red)}
+.idx .bd{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;padding:0 0 34px}
+.idx .bd img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:grayscale(.2)}
+.idx .bd ul{list-style:none;margin:0 0 22px}
+.idx .bd li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.idx .bd li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--red);margin-right:12px;vertical-align:middle}
+.idx .bd .q{font:600 15px var(--f);background:none;border:0;border-bottom:2px solid var(--red);padding:4px 0;cursor:pointer;color:var(--ink)}
+
+/* proses penempatan: memang satu urutan */
+.steps{background:var(--ink);color:#fff}
+.steps .hd p{color:rgba(255,255,255,.7)}
+.st{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.2)}
+.st div{padding:28px 22px 6px 0;border-right:1px solid rgba(255,255,255,.12);margin-right:22px}
+.st div:last-child{border-right:0;margin-right:0}
+.st b{display:block;font-stretch:68%;font-weight:800;font-size:54px;line-height:1;color:var(--red);margin-bottom:16px}
+.st h4{font-size:19px;margin-bottom:8px}
+.st p{color:rgba(255,255,255,.72);font-size:15.5px}
+
+/* borang korporat */
+.qf{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}
+.qf aside h2{font-size:clamp(40px,4.6vw,64px);margin-bottom:22px}
+.qf aside p{color:var(--steel);margin-bottom:22px}
+.qf aside .wa{font-weight:700;font-size:22px;text-decoration:none;border-bottom:2px solid var(--red)}
+form{background:#fff;border:1px solid var(--line);padding:36px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fg{margin-bottom:18px}
+label,.lb{display:block;font-weight:600;font-size:14.5px;margin-bottom:7px}
+input,select,textarea{width:100%;font:16px var(--f);padding:13px 14px;border:1.5px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:500}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:9px 14px;border:1.5px solid var(--line);border-radius:2px;cursor:pointer;font-size:14.5px}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.err{display:none;color:var(--red);font-weight:600;font-size:14.5px;margin-bottom:14px}
+form .btn{width:100%;justify-content:center;padding:18px}
+.note{color:var(--steel);font-size:13.5px;margin-top:12px;text-align:center}
+
+/* individu */
+.indv{background:var(--blue);color:#fff}
+.indv .hd p{color:rgba(255,255,255,.8)}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(255,255,255,.18)}
+.ig article{background:var(--blue);padding:34px 30px 30px;display:flex;flex-direction:column}
+.ig h3{font-size:34px;margin-bottom:12px}
+.ig p{opacity:.86;font-size:16px;margin-bottom:22px}
+.ig form{background:var(--blue-d);border:0;padding:20px;margin-top:auto}
+.ig label{color:#fff}
+.ig input,.ig select{background:#fff;border-color:#fff}
+.ig .btn{background:#fff;color:var(--blue-d)}.ig .btn:hover{background:var(--ink);color:#fff}
+
+/* pejabat */
+.off{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;border:1px solid var(--line);background:#fff}
+.off .a{padding:44px}
+.off h2{font-size:clamp(36px,4vw,56px);margin-bottom:20px}
+.off address{font-style:normal;font-size:18px;margin-bottom:20px}
+.off .rt{display:flex;gap:10px;align-items:center;color:var(--steel);margin-bottom:26px;font-size:15.5px}
+.off .rt b{color:var(--ink)}
+.off .m{min-height:380px}
+.off iframe{width:100%;height:100%;border:0;display:block}
+
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:60px 0 110px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:30px}
+footer img{height:120px;width:auto;margin-bottom:12px}
+footer h5{color:#fff;font-size:15px;margin-bottom:12px}
+footer p,footer a{display:block;margin-bottom:6px;text-decoration:none}
+footer a:hover{color:#fff}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.mbar{display:none}
+
+@media (max-width:980px){
+  .aud .hide,.nav nav,.nav .btn{display:none}
+  .brand b{font-size:19px}.brand img{height:38px}.nav .wrap{height:64px}
+  .split{flex-direction:column;min-height:auto}
+  .pane{padding:44px 24px 48px;min-height:0;flex:none}
+  .aud .ph b{display:none}
+  .pane.i{text-align:left;justify-content:flex-start}.pane.i p{margin-left:0}.pane.i ul,.pane.i .acts{justify-content:flex-start}
+  .seam{top:auto;bottom:auto;left:auto;right:22px;transform:none;width:84px;position:absolute;margin-top:-42px}
+  .seam{display:none}
+  .proof .wrap{grid-template-columns:1fr 1fr}.proof .t{grid-column:1/-1;padding:28px 0 10px}.proof .s{border-left:0;border-top:1px solid var(--line);padding:22px 0}
+  section.pad{padding:76px 0}
+  .hd,.qf,.off{grid-template-columns:1fr;gap:22px}
+  .idx summary{grid-template-columns:1fr 40px}.idx summary span{display:none}
+  .idx .bd{grid-template-columns:1fr;gap:20px}
+  .st{grid-template-columns:1fr}.st div{border-right:0;margin-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding:22px 0}
+  .ig{grid-template-columns:1fr}
+  .plate{margin-left:0}
+  .fr{grid-template-columns:1fr;gap:0}
+  form{padding:24px}
+  .off .a{padding:28px}.off .m{min-height:300px}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .mbar .btn{justify-content:center;padding:15px}
+  .wrap{padding:0 22px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="aud">
+  <div class="wrap">
+    <a href="#corporate" class="c">Corporate</a>
+    <a href="#individual" class="i">Individual</a>
+    <span class="sp"></span>
+    <a href="#office" class="hide">Bandar Puteri Bangi</a>
+    <a class="ph" href="https://wa.me/60148132590"><b>WhatsApp </b>014-813 2590</a>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="HH RISK Consultants, home"><img src="../media/logo-mark.png" alt=""><span><b>HH Risk Consultants</b><small>Your risk we manage</small></span></a>
+    <nav aria-label="Main">
+      <a href="#corporate">Corporate cover</a>
+      <a href="#placement">How we place</a>
+      <a href="#individual">Individual</a>
+      <a href="#office">Office</a>
+    </nav>
+    <a class="btn btn-ink" href="#quote">Request a quote</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="split" aria-label="Choose your cover">
+  <div class="pane c">
+    <div class="ph" aria-hidden="true"></div>
+    <div class="in">
+      <span class="k">For companies &amp; contractors</span>
+      <h1 class="cond">Cover your principal will accept.</h1>
+      <p>Liability, project, workforce and drone insurance for oil &amp; gas contractors and growing businesses, arranged to the limits written in your contract.</p>
+      <ul><li>CGL (O&amp;G)</li><li>Contractor's All Risk</li><li>Workmen's Comp</li><li>Drone</li><li>Group H&amp;S</li><li>SME Fire</li></ul>
+      <div class="acts"><a class="btn btn-w" href="#quote">Get a corporate quote</a><a class="btn btn-line" href="#corporate">See all cover</a></div>
+    </div>
+  </div>
+  <div class="pane i" id="individual-hero">
+    <div class="in">
+      <span class="k">For you &amp; your family</span>
+      <h2 class="cond">Road tax to umrah, in one chat.</h2>
+      <p>Renew motor insurance and road tax for cars, motorcycles, buses and lorries, or get travel and umrah cover before you fly.</p>
+      <ul><li>Motor &amp; road tax</li><li>Travel &amp; umrah</li><li>PI for doctors</li></ul>
+      <form class="plate" data-k="hero" novalidate>
+        <label for="hp">Renew road tax and insurance</label>
+        <div><input id="hp" placeholder="Plate number, e.g. BKL 1234" autocapitalize="characters" autocomplete="off"><button class="btn btn-w" type="submit">Get price</button></div>
+      </form>
+    </div>
+  </div>
+  <div class="seam" aria-hidden="true"><div class="sh"><img src="../media/logo-mark.png" alt=""></div></div>
+</section>
+
+<section class="proof" aria-label="About HH RISK">
+  <div class="wrap">
+    <div class="t cond">Your risk we manage, since 2016.</div>
+    <div class="s"><b>5.0</b><span>Google rating from 6 reviews</span></div>
+    <div class="s"><b>9</b><span>Lines of cover, corporate and individual</span></div>
+    <div class="s"><b>1</b><span>Consultant on your account, from quote to claim</span></div>
+  </div>
+</section>
+
+<section class="pad" id="corporate">
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="tag c"><i></i>Corporate</span><h2 class="cond">Seven lines, written for site work.</h2></div>
+      <p>Principals and main contractors ask for specific cover before you mobilise. Open a line to see what it protects and who usually needs it.</p>
+    </div>
+    <div class="idx" id="idx"></div>
+  </div>
+</section>
+
+<section class="pad steps" id="placement">
+  <div class="wrap">
+    <div class="hd">
+      <h2 class="cond">How we place your cover.</h2>
+      <p>The same steps for a single drone policy or a full contractor package. You deal with one consultant throughout.</p>
+    </div>
+    <div class="st">
+      <div><b>1</b><h4>Brief</h4><p>Send the contract clause or tender requirement. We read the limits and the wording.</p></div>
+      <div><b>2</b><h4>Market</h4><p>We take your risk to insurers that write this class of business.</p></div>
+      <div><b>3</b><h4>Compare</h4><p>You see premiums, deductibles and exclusions side by side, in plain language.</p></div>
+      <div><b>4</b><h4>Issue</h4><p>Policy and cover note issued in the format your principal asks for.</p></div>
+      <div><b>5</b><h4>Claims</h4><p>If something happens on site, we prepare and follow up the claim with you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="quote">
+  <div class="wrap qf">
+    <aside>
+      <span class="tag c"><i></i>Corporate quote</span>
+      <h2 class="cond">Send the brief, get terms.</h2>
+      <p>Fill in what you know. The form opens WhatsApp with your brief written out, so you can check it before sending.</p>
+      <p>Prefer to talk first?</p>
+      <a class="wa" href="https://wa.me/60148132590">014-813 2590</a>
+    </aside>
+    <form id="f" novalidate>
+      <div class="fr">
+        <div class="fg"><label for="co">Company name</label><input id="co" autocomplete="organization"></div>
+        <div class="fg"><label for="nm">Your name</label><input id="nm" autocomplete="name"></div>
+      </div>
+      <div class="fg"><span class="lb">Cover required</span>
+        <div class="chips" id="cv"></div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label for="sec">Sector</label><select id="sec"><option>Offshore support</option><option>Downstream / plant</option><option>Fabrication &amp; welding</option><option>Drone / inspection</option><option>Engineering &amp; construction</option><option>Other business</option></select></div>
+        <div class="fg"><label for="pr">Principal or client (if any)</label><input id="pr" placeholder="e.g. PETRONAS, Shell"></div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label for="val">Contract value</label><select id="val"><option>Below RM 500k</option><option>RM 500k – 2m</option><option>RM 2m – 10m</option><option>Above RM 10m</option><option>Not sure</option></select></div>
+        <div class="fg"><label for="lol">Limit of liability</label><select id="lol"><option>As required by contract</option><option>RM 1m</option><option>RM 2m</option><option>RM 5m</option><option>RM 10m</option><option>Above RM 10m</option><option>Not sure</option></select></div>
+      </div>
+      <div class="fr">
+        <div class="fg"><label for="dt">Cover needed from</label><input id="dt" type="date"></div>
+        <div class="fg"><label for="hc">Number of workers</label><input id="hc" inputmode="numeric" placeholder="e.g. 25"></div>
+      </div>
+      <div class="fg"><label for="nt">Notes</label><textarea id="nt" rows="3" placeholder="Site location, project duration, anything in the contract clause"></textarea></div>
+      <div class="err" id="er" role="alert">Fill in your company name, your name and at least one type of cover.</div>
+      <button class="btn btn-ink" type="submit">Send brief on WhatsApp</button>
+      <p class="note">Opens WhatsApp to 014-813 2590 with your brief filled in.</p>
+    </form>
+  </div>
+</section>
+
+<section class="pad indv" id="individual">
+  <div class="wrap">
+    <div class="hd">
+      <div><span class="tag i" style="color:#fff"><i style="background:#fff"></i>Individual</span><h2 class="cond">Sorted before you leave the chat.</h2></div>
+      <p>Tell us the basics below. We reply on WhatsApp with the premium and what you need to send.</p>
+    </div>
+    <div class="ig">
+      <article>
+        <h3 class="cond">Motor &amp; road tax</h3>
+        <p>Cars, motorcycles, buses and lorries. Insurance and road tax renewed together.</p>
+        <form class="mini" data-k="motor" novalidate>
+          <div class="fg"><label for="m1">Plate number</label><input id="m1" placeholder="e.g. BKL 1234" autocapitalize="characters"></div>
+          <div class="fg"><label for="m2">Vehicle</label><select id="m2"><option>Car</option><option>Motorcycle</option><option>Bus</option><option>Lorry</option></select></div>
+          <button class="btn" type="submit">Get motor quote</button>
+        </form>
+      </article>
+      <article>
+        <h3 class="cond">Travel &amp; umrah</h3>
+        <p>Medical, lost baggage and trip cancellation cover for holidays and umrah.</p>
+        <form class="mini" data-k="travel" novalidate>
+          <div class="fg"><label for="t1">Travelling for</label><select id="t1"><option>Umrah</option><option>Holiday overseas</option><option>Business trip</option></select></div>
+          <div class="fg"><label for="t2">Number of travellers</label><input id="t2" inputmode="numeric" placeholder="e.g. 4"></div>
+          <button class="btn" type="submit">Get travel quote</button>
+        </form>
+      </article>
+      <article>
+        <h3 class="cond">PI for doctors</h3>
+        <p>Professional indemnity against medical negligence claims and legal costs.</p>
+        <form class="mini" data-k="pi" novalidate>
+          <div class="fg"><label for="p1">Practice</label><select id="p1"><option>General practitioner</option><option>Specialist</option><option>Dental</option><option>Clinic owner</option></select></div>
+          <div class="fg"><label for="p2">Clinic or hospital (optional)</label><input id="p2"></div>
+          <button class="btn" type="submit">Get PI quote</button>
+        </form>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="office">
+  <div class="wrap">
+    <div class="off">
+      <div class="a">
+        <span class="tag c"><i></i>Office</span>
+        <h2 class="cond">Walk in, Bandar Puteri Bangi.</h2>
+        <address>No. 19-G, Jalan Puteri 2A/3,<br>Bandar Puteri Bangi,<br>43000 Kajang, Selangor</address>
+        <div class="rt"><b>5.0</b> on Google, 6 reviews</div>
+        <a class="btn btn-ink" href="https://www.google.com/maps?q=HH+Risk+Consultants+-+Renew+Roadtax+%26+Insurance,+19+Jln+Puteri+2A%2F3,+43000+Bangi,+Selangor" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="m"><iframe title="Map to HH RISK office" loading="lazy" src="https://www.google.com/maps?q=HH+Risk+Consultants+-+Renew+Roadtax+%26+Insurance,+19+Jln+Puteri+2A%2F3,+43000+Bangi,+Selangor&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="../media/logo-full.png" alt="HH RISK Consultants, your risk we manage"><p>© 2026 HH RISK Consultants</p></div>
+    <div><h5>Corporate</h5><a href="#corporate">CGL (Oil &amp; gas)</a><a href="#corporate">Contractor's All Risk</a><a href="#corporate">Workmen's Compensation</a><a href="#corporate">Drone insurance</a><a href="#corporate">Group Hospital &amp; Surgical</a><a href="#corporate">SME Fire</a></div>
+    <div><h5>Individual</h5><a href="#individual">Motor &amp; road tax</a><a href="#individual">Travel &amp; umrah</a><a href="#individual">PI for doctors</a></div>
+    <div><h5>Contact</h5><a href="https://wa.me/60148132590">WhatsApp 014-813 2590</a><p>No. 19-G, Jalan Puteri 2A/3, Bandar Puteri Bangi, 43000 Kajang, Selangor</p></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/60148132590" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<div class="mbar"><a class="btn btn-ink" href="#quote">Corporate quote</a><a class="btn" style="background:var(--blue);color:#fff" href="#individual">Renew road tax</a></div>
+
+<script>
+const WA='60148132590';
+const LINES=[
+ {n:"Comprehensive General Liability",s:"Oil & gas and site contractors",img:"plant-night.jpg",a:"Required by most principals before you are allowed on site.",b:["Third-party bodily injury and property damage","Onshore and offshore operations","Limits set to the figure in your contract"]},
+ {n:"Contractor's All Risk",s:"EPCC, engineering, construction",img:"refinery.jpg",a:"Protects the project works and materials from start until handover.",b:["Physical loss or damage to contract works","Third-party liability during the project","Period matched to project duration"]},
+ {n:"Workmen's Compensation",s:"Any company with crew on site",img:"welding.jpg",a:"Compensation for workers injured at work, including foreign workers.",b:["Injury and death compensation","Employer's legal liability","Per-contract or annual policy"]},
+ {n:"Drone (UAS) Insurance",s:"Inspection, survey and mapping teams",img:"drone.jpg",a:"For commercial drone operators working around plants, pipelines and platforms.",b:["Physical damage to drone and payload","Third-party liability","Cover for pilots on your team"]},
+ {n:"Group Hospital & Surgical",s:"Employers looking after staff",img:"specialist.jpg",a:"A medical card for every employee, with hospital bills settled directly.",b:["Room and board, surgery and ICU","Cashless admission at panel hospitals","Plans sized to your headcount"]},
+ {n:"SME Fire Insurance",s:"Businesses with premises or stock",img:"port.jpg",a:"Protects your office, warehouse, shop and stock against fire and allied perils.",b:["Building, contents and stock","Fire, lightning and explosion","Affordable premiums for SMEs"]},
+ {n:"Professional Indemnity",s:"Doctors and clinics",img:"marine.jpg",a:"Defends medical professionals against negligence claims and the legal costs that follow.",b:["Medical negligence claims","Legal defence costs","Cover for GPs, specialists and clinic owners"]}
+];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+document.getElementById('idx').innerHTML=LINES.map((x,i)=>`<details${i===0?' open':''}><summary><h3>${esc(x.n)}</h3><span>${esc(x.s)}</span><i class="pl" aria-hidden="true">+</i></summary>
+<div class="bd"><img src="../media/${x.img}" alt="" loading="lazy"><div><p style="font-size:19px;margin-bottom:16px">${esc(x.a)}</p><ul>${x.b.map(b=>`<li>${esc(b)}</li>`).join('')}</ul><button class="q" type="button" data-p="${esc(x.n)}">Quote this cover</button></div></div></details>`).join('');
+document.getElementById('cv').innerHTML=LINES.map(x=>`<label><input type="checkbox" value="${esc(x.n)}"><span>${esc(x.n)}</span></label>`).join('');
+document.querySelectorAll('.q').forEach(b=>b.onclick=()=>{document.querySelectorAll('#cv input').forEach(i=>{if(i.value===b.dataset.p)i.checked=true});document.getElementById('quote').scrollIntoView({behavior:'smooth'});});
+const open=t=>window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const cv=[...document.querySelectorAll('#cv input:checked')].map(i=>i.value);
+  const er=document.getElementById('er');
+  if(!v('co')||!v('nm')||!cv.length){er.style.display='block';return}er.style.display='none';
+  let d=v('dt');if(d){d=new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
+  open(['*Corporate quote request, HH RISK website*','','Company: '+v('co'),'Name: '+v('nm'),'Cover: '+cv.join(', '),'Sector: '+v('sec'),
+    v('pr')?'Principal: '+v('pr'):'','Contract value: '+v('val'),'Limit of liability: '+v('lol'),d?'Cover from: '+d:'',v('hc')?'Workers: '+v('hc'):'',v('nt')?'Notes: '+v('nt'):''].filter(Boolean).join('\n'));
+};
+document.querySelectorAll('form.mini,form.plate').forEach(f=>f.onsubmit=e=>{e.preventDefault();const g=id=>document.getElementById(id).value.trim();
+  const k=f.dataset.k;
+  if(k==='hero')open('Salam HH RISK, I want to renew road tax and motor insurance.\nPlate: '+(g('hp').toUpperCase()||'-'));
+  if(k==='motor')open('Salam HH RISK, I want to renew motor insurance and road tax.\nPlate: '+(g('m1').toUpperCase()||'-')+'\nVehicle: '+g('m2'));
+  if(k==='travel')open('Salam HH RISK, I need travel insurance.\nTrip: '+g('t1')+'\nTravellers: '+(g('t2')||'-'));
+  if(k==='pi')open('Salam HH RISK, I need professional indemnity insurance.\nPractice: '+g('p1')+(g('p2')?'\nClinic/hospital: '+g('p2'):''));
+});
+</script>
+</body>
+</html>
