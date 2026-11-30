@@ -18,13 +18,13 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--f);font-stretch:100%;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6}
+body{font-family:var(--f);font-stretch:100%;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;font-weight:500}
 a{color:inherit}
 img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
-.cond{font-stretch:68%;font-weight:800;text-transform:uppercase;letter-spacing:-.005em;line-height:.92}
-.btn{display:inline-flex;align-items:center;gap:10px;font:600 15.5px/1 var(--f);padding:16px 24px;border-radius:2px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.cond{font-stretch:68%;font-weight:900;text-transform:uppercase;letter-spacing:-.005em;line-height:.92}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15.5px/1 var(--f);padding:16px 24px;border-radius:2px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,color .2s}
 .btn-w{background:#fff;color:var(--ink)}.btn-w:hover{background:var(--ink);color:#fff}
 .btn-ink{background:var(--ink);color:#fff}.btn-ink:hover{background:var(--red)}
 .btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
@@ -35,16 +35,19 @@ img{display:block;max-width:100%}
 .aud a{text-decoration:none;opacity:.75}.aud a:hover{opacity:1}
 .aud a.c{opacity:1;box-shadow:inset 0 -3px 0 var(--red)}.aud a.i{opacity:1;box-shadow:inset 0 -3px 0 var(--blue)}
 .aud .sp{flex:1}
-.aud .ph{opacity:1;font-weight:600}
+.aud .ph{opacity:1;font-weight:700}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:2px}
+.lang button{font:700 13px var(--f);background:none;color:#fff;border:0;padding:5px 10px;cursor:pointer;opacity:.6}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--ink);opacity:1}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:30;background:rgba(246,247,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;height:74px;gap:34px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand img{height:46px;width:auto}
-.brand b{display:block;font-stretch:68%;font-weight:800;font-size:22px;line-height:1;text-transform:uppercase}
+.brand b{display:block;font-stretch:68%;font-weight:900;font-size:22px;line-height:1;text-transform:uppercase}
 .brand small{display:block;font-size:11.5px;color:var(--steel);letter-spacing:.06em;margin-top:3px}
-.nav nav{display:flex;gap:28px;margin-left:auto;font-weight:500;font-size:15.5px}
+.nav nav{display:flex;gap:28px;margin-left:auto;font-weight:600;font-size:15.5px}
 .nav nav a{text-decoration:none}.nav nav a:hover{color:var(--red)}
 .nav .btn{padding:13px 20px}
 
@@ -61,7 +64,7 @@ img{display:block;max-width:100%}
 .pane.i p{margin-left:auto}
 .pane ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px}
 .pane.i ul{justify-content:flex-end}
-.pane li{font-size:14px;font-weight:500;padding:6px 12px;border:1px solid rgba(255,255,255,.4);border-radius:2px}
+.pane li{font-size:14px;font-weight:600;padding:6px 12px;border:1px solid rgba(255,255,255,.4);border-radius:2px}
 .pane .acts{display:flex;gap:12px;flex-wrap:wrap}.pane.i .acts{justify-content:flex-end}
 .plate{background:none;border:0;padding:0;max-width:460px;margin-left:auto;text-align:left}
 .plate label{color:#fff;font-size:15px}
@@ -86,7 +89,7 @@ img{display:block;max-width:100%}
 .proof .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:stretch}
 .proof .t{padding:34px 28px 34px 0;font-size:clamp(26px,2.6vw,36px)}
 .proof .s{padding:30px 26px;border-left:1px solid var(--line)}
-.proof .s b{display:block;font-stretch:68%;font-weight:800;font-size:40px;line-height:1}
+.proof .s b{display:block;font-stretch:68%;font-weight:900;font-size:40px;line-height:1}
 .proof .s span{color:var(--steel);font-size:14.5px}
 
 /* seksyen */
@@ -103,7 +106,7 @@ section.pad{padding:110px 0}
 .idx details{border-bottom:1px solid var(--line)}
 .idx summary{list-style:none;display:grid;grid-template-columns:1.25fr 1fr 40px;gap:24px;align-items:center;padding:26px 0;cursor:pointer}
 .idx summary::-webkit-details-marker{display:none}
-.idx summary h3{font-size:clamp(24px,2.4vw,34px);font-stretch:68%;font-weight:800;text-transform:uppercase;line-height:1}
+.idx summary h3{font-size:clamp(24px,2.4vw,34px);font-stretch:68%;font-weight:900;text-transform:uppercase;line-height:1}
 .idx summary span{color:var(--steel);font-size:15.5px}
 .idx summary .pl{width:40px;height:40px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px;transition:transform .3s,background .2s}
 .idx details[open] .pl{transform:rotate(45deg);background:var(--red);border-color:var(--red);color:#fff}
@@ -121,8 +124,8 @@ section.pad{padding:110px 0}
 .st{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(255,255,255,.2)}
 .st div{padding:28px 22px 6px 0;border-right:1px solid rgba(255,255,255,.12);margin-right:22px}
 .st div:last-child{border-right:0;margin-right:0}
-.st b{display:block;font-stretch:68%;font-weight:800;font-size:54px;line-height:1;color:var(--red);margin-bottom:16px}
-.st h4{font-size:19px;margin-bottom:8px}
+.st b{display:block;font-stretch:68%;font-weight:900;font-size:54px;line-height:1;color:var(--red);margin-bottom:16px}
+.st h4{font-size:19px;font-weight:800;margin-bottom:8px}
 .st p{color:rgba(255,255,255,.72);font-size:15.5px}
 
 /* borang korporat */
@@ -133,11 +136,11 @@ section.pad{padding:110px 0}
 form{background:#fff;border:1px solid var(--line);padding:36px}
 .fr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .fg{margin-bottom:18px}
-label,.lb{display:block;font-weight:600;font-size:14.5px;margin-bottom:7px}
+label,.lb{display:block;font-weight:700;font-size:14.5px;margin-bottom:7px}
 input,select,textarea{width:100%;font:16px var(--f);padding:13px 14px;border:1.5px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink)}
 input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{margin:0;font-weight:500}
+.chips label{margin:0;font-weight:600}
 .chips input{position:absolute;opacity:0;width:1px;height:1px}
 .chips span{display:inline-block;padding:9px 14px;border:1.5px solid var(--line);border-radius:2px;cursor:pointer;font-size:14.5px}
 .chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -201,7 +204,8 @@ footer a:hover{color:#fff}
   footer .wrap{grid-template-columns:1fr 1fr}
   .fab{display:none}
   .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
-  .mbar .btn{justify-content:center;padding:15px}
+  .mbar .btn{justify-content:center;padding:15px 8px;font-size:14.5px;white-space:nowrap}
+  .aud .wrap{gap:14px;font-size:13px}.aud .ph{white-space:nowrap}.lang button{padding:4px 8px}
   .wrap{padding:0 22px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
@@ -215,6 +219,7 @@ footer a:hover{color:#fff}
     <a href="#individual" class="i">Individual</a>
     <span class="sp"></span>
     <a href="#office" class="hide">Bandar Puteri Bangi</a>
+    <span class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ms" aria-pressed="false">BM</button></span>
     <a class="ph" href="https://wa.me/60148132590"><b>WhatsApp </b>014-813 2590</a>
   </div>
 </div>
@@ -430,6 +435,55 @@ document.querySelectorAll('form.mini,form.plate').forEach(f=>f.onsubmit=e=>{e.pr
   if(k==='travel')open('Salam HH RISK, I need travel insurance.\nTrip: '+g('t1')+'\nTravellers: '+(g('t2')||'-'));
   if(k==='pi')open('Salam HH RISK, I need professional indemnity insurance.\nPractice: '+g('p1')+(g('p2')?'\nClinic/hospital: '+g('p2'):''));
 });
+// bahasa: default English, BM melalui suis
+const BM={
+"Corporate":"Korporat","Individual":"Individu","Corporate cover":"Perlindungan korporat","How we place":"Cara kami urus","Office":"Pejabat","Request a quote":"Minta sebut harga",
+"Your risk we manage":"Risiko anda, kami urus","For companies & contractors":"Untuk syarikat & kontraktor","Cover your principal will accept.":"Perlindungan yang principal anda terima.",
+"Liability, project, workforce and drone insurance for oil & gas contractors and growing businesses, arranged to the limits written in your contract.":"Insurans liabiliti, projek, pekerja dan dron untuk kontraktor minyak & gas serta perniagaan yang berkembang, disusun ikut had dalam kontrak anda.",
+"Get a corporate quote":"Sebut harga korporat","See all cover":"Lihat semua perlindungan","For you & your family":"Untuk anda & keluarga","Road tax to umrah, in one chat.":"Roadtax hingga umrah, dalam satu chat.",
+"Renew motor insurance and road tax for cars, motorcycles, buses and lorries, or get travel and umrah cover before you fly.":"Renew insurans motor dan roadtax untuk kereta, motosikal, bas dan lori, atau dapatkan perlindungan perjalanan dan umrah sebelum berlepas.",
+"Motor & road tax":"Motor & roadtax","Travel & umrah":"Perjalanan & umrah","PI for doctors":"PI untuk doktor","Renew road tax and insurance":"Renew roadtax dan insurans","Get price":"Dapatkan harga","Plate number, e.g. BKL 1234":"Nombor plat, cth. BKL 1234",
+"Your risk we manage, since 2016.":"Risiko anda, kami urus, sejak 2016.","Google rating from 6 reviews":"Penilaian Google daripada 6 ulasan","Lines of cover, corporate and individual":"Jenis perlindungan, korporat dan individu","Consultant on your account, from quote to claim":"Perunding untuk akaun anda, dari sebut harga hingga tuntutan",
+"Seven lines, written for site work.":"Tujuh perlindungan, untuk kerja di tapak.","Principals and main contractors ask for specific cover before you mobilise. Open a line to see what it protects and who usually needs it.":"Principal dan kontraktor utama minta perlindungan tertentu sebelum anda mula kerja. Buka setiap satu untuk lihat apa yang dilindungi dan siapa yang biasanya perlu.",
+"How we place your cover.":"Cara kami uruskan perlindungan anda.","The same steps for a single drone policy or a full contractor package. You deal with one consultant throughout.":"Langkah yang sama untuk satu polisi dron atau pakej kontraktor penuh. Anda berurusan dengan satu perunding sahaja.",
+"Brief":"Taklimat","Send the contract clause or tender requirement. We read the limits and the wording.":"Hantar klausa kontrak atau syarat tender. Kami teliti had dan perkataannya.",
+"Market":"Pasaran","We take your risk to insurers that write this class of business.":"Kami bawa risiko anda kepada syarikat insurans yang menerima jenis perniagaan ini.",
+"Compare":"Banding","You see premiums, deductibles and exclusions side by side, in plain language.":"Anda lihat premium, deduktibel dan pengecualian sebelah-menyebelah, dalam bahasa mudah.",
+"Issue":"Keluarkan","Policy and cover note issued in the format your principal asks for.":"Polisi dan cover note dikeluarkan dalam format yang principal anda minta.",
+"Claims":"Tuntutan","If something happens on site, we prepare and follow up the claim with you.":"Jika berlaku sesuatu di tapak, kami sediakan dan susuli tuntutan bersama anda.",
+"Corporate quote":"Sebut harga korporat","Send the brief, get terms.":"Hantar taklimat, terima tawaran.","Fill in what you know. The form opens WhatsApp with your brief written out, so you can check it before sending.":"Isi apa yang anda tahu. Borang ini buka WhatsApp dengan taklimat anda sudah ditulis, jadi anda boleh semak sebelum hantar.",
+"Prefer to talk first?":"Mahu berbincang dahulu?","Company name":"Nama syarikat","Your name":"Nama anda","Cover required":"Perlindungan diperlukan","Sector":"Sektor","Principal or client (if any)":"Principal atau klien (jika ada)",
+"Contract value":"Nilai kontrak","Limit of liability":"Had liabiliti","Cover needed from":"Perlindungan bermula","Number of workers":"Bilangan pekerja","Notes":"Catatan",
+"Site location, project duration, anything in the contract clause":"Lokasi tapak, tempoh projek, apa-apa dalam klausa kontrak","e.g. PETRONAS, Shell":"cth. PETRONAS, Shell","e.g. 25":"cth. 25","e.g. 4":"cth. 4","e.g. BKL 1234":"cth. BKL 1234",
+"Fill in your company name, your name and at least one type of cover.":"Isi nama syarikat, nama anda dan sekurang-kurangnya satu jenis perlindungan.","Send brief on WhatsApp":"Hantar taklimat melalui WhatsApp","Opens WhatsApp to 014-813 2590 with your brief filled in.":"Buka WhatsApp ke 014-813 2590 dengan taklimat anda sudah diisi.",
+"Offshore support":"Sokongan luar pesisir","Downstream / plant":"Hiliran / loji","Fabrication & welding":"Fabrikasi & kimpalan","Drone / inspection":"Dron / pemeriksaan","Engineering & construction":"Kejuruteraan & pembinaan","Other business":"Perniagaan lain",
+"Below RM 500k":"Bawah RM 500k","Above RM 10m":"Atas RM 10j","Not sure":"Tidak pasti","As required by contract":"Ikut kontrak",
+"Sorted before you leave the chat.":"Selesai sebelum anda tutup chat.","Tell us the basics below. We reply on WhatsApp with the premium and what you need to send.":"Beri maklumat asas di bawah. Kami balas di WhatsApp dengan premium dan dokumen yang perlu dihantar.",
+"Cars, motorcycles, buses and lorries. Insurance and road tax renewed together.":"Kereta, motosikal, bas dan lori. Insurans dan roadtax diperbaharui serentak.","Plate number":"Nombor plat","Vehicle":"Kenderaan","Car":"Kereta","Motorcycle":"Motosikal","Bus":"Bas","Lorry":"Lori","Get motor quote":"Sebut harga motor",
+"Medical, lost baggage and trip cancellation cover for holidays and umrah.":"Perlindungan perubatan, kehilangan bagasi dan pembatalan perjalanan untuk percutian dan umrah.","Travelling for":"Tujuan perjalanan","Holiday overseas":"Percutian luar negara","Business trip":"Urusan kerja","Number of travellers":"Bilangan pengembara","Get travel quote":"Sebut harga perjalanan",
+"Professional indemnity against medical negligence claims and legal costs.":"Indemniti profesional terhadap tuntutan kecuaian perubatan dan kos guaman.","Practice":"Amalan","General practitioner":"Pengamal am","Specialist":"Pakar","Dental":"Pergigian","Clinic owner":"Pemilik klinik","Clinic or hospital (optional)":"Klinik atau hospital (pilihan)","Get PI quote":"Sebut harga PI",
+"Walk in, Bandar Puteri Bangi.":"Singgah di Bandar Puteri Bangi.","on Google, 6 reviews":"di Google, 6 ulasan","Get directions":"Dapatkan arah","Quote this cover":"Sebut harga perlindungan ini","Travel & Umrah":"Perjalanan & Umrah",
+"Oil & gas and site contractors":"Kontraktor minyak & gas dan tapak","EPCC, engineering, construction":"EPCC, kejuruteraan, pembinaan","Any company with crew on site":"Syarikat yang ada pekerja di tapak","Inspection, survey and mapping teams":"Pasukan pemeriksaan, ukur dan pemetaan","Employers looking after staff":"Majikan yang menjaga staf","Businesses with premises or stock":"Perniagaan yang ada premis atau stok","Doctors and clinics":"Doktor dan klinik",
+"Required by most principals before you are allowed on site.":"Diwajibkan oleh kebanyakan principal sebelum anda dibenarkan masuk tapak.","Third-party bodily injury and property damage":"Kecederaan dan kerosakan harta pihak ketiga","Onshore and offshore operations":"Operasi darat dan luar pesisir","Limits set to the figure in your contract":"Had ditetapkan ikut angka dalam kontrak",
+"Protects the project works and materials from start until handover.":"Melindungi kerja dan bahan projek dari mula hingga serah.","Physical loss or damage to contract works":"Kehilangan atau kerosakan fizikal kerja kontrak","Third-party liability during the project":"Liabiliti pihak ketiga sepanjang projek","Period matched to project duration":"Tempoh ikut jangka masa projek",
+"Compensation for workers injured at work, including foreign workers.":"Pampasan untuk pekerja yang cedera semasa bekerja, termasuk pekerja asing.","Injury and death compensation":"Pampasan kecederaan dan kematian","Employer's legal liability":"Liabiliti undang-undang majikan","Per-contract or annual policy":"Polisi ikut kontrak atau tahunan",
+"For commercial drone operators working around plants, pipelines and platforms.":"Untuk operator dron komersial yang bekerja di sekitar loji, saluran paip dan pelantar.","Physical damage to drone and payload":"Kerosakan fizikal dron dan muatan","Third-party liability":"Liabiliti pihak ketiga","Cover for pilots on your team":"Perlindungan untuk juruterbang dalam pasukan anda",
+"A medical card for every employee, with hospital bills settled directly.":"Kad perubatan untuk setiap pekerja, bil hospital dibayar terus.","Room and board, surgery and ICU":"Bilik, pembedahan dan ICU","Cashless admission at panel hospitals":"Masuk wad tanpa tunai di hospital panel","Plans sized to your headcount":"Pelan ikut bilangan pekerja",
+"Protects your office, warehouse, shop and stock against fire and allied perils.":"Melindungi pejabat, gudang, kedai dan stok daripada kebakaran dan bencana berkaitan.","Building, contents and stock":"Bangunan, kandungan dan stok","Fire, lightning and explosion":"Kebakaran, kilat dan letupan","Affordable premiums for SMEs":"Premium mampu milik untuk PKS",
+"Defends medical professionals against negligence claims and the legal costs that follow.":"Melindungi pengamal perubatan daripada tuntutan kecuaian dan kos guaman berkaitan.","Medical negligence claims":"Tuntutan kecuaian perubatan","Legal defence costs":"Kos pembelaan guaman","Cover for GPs, specialists and clinic owners":"Perlindungan untuk GP, pakar dan pemilik klinik",
+"Renew road tax":"Renew roadtax","Contact":"Hubungi","Opens WhatsApp":"Buka WhatsApp"
+};
+const EN=new WeakMap();
+function nodes(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const a=[];let n;while(n=w.nextNode()){if(n.parentElement.closest('script,style'))continue;if(n.nodeValue.trim())a.push(n)}return a}
+function setL(l){
+  nodes().forEach(n=>{if(!EN.has(n))EN.set(n,n.nodeValue);const en=EN.get(n),k=en.trim();n.nodeValue=l==='ms'&&BM[k]?en.replace(k,BM[k]):en});
+  document.querySelectorAll('[placeholder]').forEach(i=>{if(!i.dataset.en)i.dataset.en=i.placeholder;i.placeholder=l==='ms'&&BM[i.dataset.en]?BM[i.dataset.en]:i.dataset.en});
+  document.documentElement.lang=l==='ms'?'ms':'en';
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  try{localStorage.hhl2=l}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+try{if(localStorage.hhl2==='ms')setL('ms')}catch(e){}
 </script>
 </body>
 </html>
